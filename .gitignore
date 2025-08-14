@@ -1,0 +1,47 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.so
+*.egg-info/
+.eggs/
+
+# Django stuff:
+*.log
+db.sqlite3
+media/
+staticfiles/
+
+# Migrations (optional: ignore only after first commit)
+*/migrations/*
+!*/migrations/__init__.py
+
+# Environment variables
+.env
+*.env
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Coverage & test
+.coverage
+htmlcov/
+pytest_cache/
+
+# Pipenv / Poetry
+Pipfile.lock
+poetry.lock
+
